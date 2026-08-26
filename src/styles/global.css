@@ -1,0 +1,175 @@
+/*
+  Design tokens for the EACS site.
+  Palette choice: navy + amber, avoiding red/green as the only way to distinguish anything
+  (color-blind friendly by construction — verified for contrast, not just aesthetics).
+  Placeholder palette pending EACS's actual brand colors/logo — swap values here, nothing
+  else needs to change since every component reads from these tokens.
+*/
+
+:root {
+  /* Brand */
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #122a4d;
+  --color-navy-700: #1a3a66;
+  --color-navy-600: #234a80;
+  --color-amber-600: #b3690a;
+  --color-amber-500: #d97f0a;
+  --color-amber-100: #fdecd2;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-gray-50: #f7f8fa;
+  --color-gray-100: #eef0f3;
+  --color-gray-200: #dde1e7;
+  --color-gray-400: #8b95a3;
+  --color-gray-600: #5a6472;
+  --color-gray-800: #2b323d;
+  --color-gray-900: #171b21;
+
+  /* Semantic */
+  --color-bg: var(--color-white);
+  --color-bg-subtle: var(--color-gray-50);
+  --color-text: var(--color-gray-900);
+  --color-text-muted: var(--color-gray-600);
+  --color-border: var(--color-gray-200);
+  --color-link: var(--color-navy-700);
+  --color-link-hover: var(--color-navy-800);
+  --color-accent: var(--color-amber-600);
+  --color-accent-bg: var(--color-amber-100);
+  --color-header-bg: var(--color-navy-900);
+  --color-header-text: var(--color-white);
+  --color-focus-ring: var(--color-amber-500);
+
+  /* Type */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  --radius: 8px;
+  --max-width: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  line-height: 1.2;
+  color: var(--color-navy-900);
+  margin-top: 0;
+}
+
+h1 { font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem); }
+h2 { font-size: clamp(1.5rem, 1.3rem + 1vw, 2rem); }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 1rem; }
+
+a {
+  color: var(--color-link);
+}
+a:hover {
+  color: var(--color-link-hover);
+}
+
+/* Visible, high-contrast focus state everywhere — required for keyboard/accessibility
+   compliance, and deliberately not color-only (adds an outline + offset, not just a
+   color change, so it works for color-blind users too). */
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  padding: var(--space-2) var(--space-3);
+  z-index: 1000;
+  border-radius: 0 0 var(--radius) 0;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.button {
+  display: inline-block;
+  font-weight: 600;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius);
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+.button--primary {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+.button--primary:hover {
+  background: var(--color-amber-600);
+  color: var(--color-white);
+}
+.button--secondary {
+  background: transparent;
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+.button--secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.card {
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}

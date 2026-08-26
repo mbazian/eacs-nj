@@ -1,11 +1,159 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="Home" description="Empowerment Academy Charter School is a free, K-12 public charter school in Jersey City, NJ, with campuses across the city.">
+  <section class="hero">
+    <div class="container hero__inner">
+      <div>
+        <p class="hero__eyebrow">Grades K–12 · Jersey City, NJ</p>
+        <h1>Empower our scholars. Empower our families. Empower our community.</h1>
+        <p class="hero__lede">
+          Empowerment Academy Charter School is a free, public charter school open to all
+          students on a space-available basis, with a high-expectations academic culture
+          and a warm, joyful school community.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="/admissions/">Apply Today</a>
+          <a class="button button--secondary" href="/district/">Learn About EA</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Our Mission</h2>
+    <p class="lede">
+      We are committed to developing values, skills, knowledge, confidence and character in
+      our scholars that will propel them to success in school, college and career, and lead
+      them to experience a happy, contributory life.
+    </p>
+    <p>
+      We have high expectations for our scholars and an accelerated curriculum that
+      challenges them — but we never let a scholar be defeated by the challenge. We monitor
+      each scholar's learning growth, and the minute we see a scholar struggling, we provide
+      tutoring or other assistance so every scholar masters the skills they may have
+      initially found difficult.
+    </p>
+  </section>
+
+  <section class="container section">
+    <h2>Quick Links</h2>
+    <div class="quick-links">
+      <a class="card quick-links__item" href="/admissions/">
+        <h3>Apply for 2026–2027</h3>
+        <p>Free, open enrollment for grades K–12. Applications take about 2 minutes.</p>
+      </a>
+      <a class="card quick-links__item" href="/public-notices/meetings/">
+        <h3>Board Meetings</h3>
+        <p>Agendas, minutes, and upcoming meeting dates for the Board of Trustees.</p>
+      </a>
+      <a class="card quick-links__item" href="/calendar/">
+        <h3>Calendar</h3>
+        <p>School year dates, half days, and events across all campuses.</p>
+      </a>
+      <a class="card quick-links__item" href="/district/team/">
+        <h3>Staff Directory</h3>
+        <p>Find contact information for teachers and staff by school and department.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Our Campuses</h2>
+    <div class="campuses">
+      <div class="card">
+        <h3>Elementary School</h3>
+        <p>Grades K–4<br />240 Ege Ave, Jersey City, NJ</p>
+      </div>
+      <div class="card">
+        <h3>Middle School</h3>
+        <p>Grades 5–8<br />211 Sherman Ave, Jersey City, NJ</p>
+      </div>
+      <div class="card">
+        <h3>High School</h3>
+        <p>Grades 9–10<br />193 Old Bergen Rd, Jersey City, NJ</p>
+      </div>
+      <div class="card">
+        <h3>High School</h3>
+        <p>Grades 11–12<br />70 Claremont Ave, Jersey City, NJ</p>
+      </div>
+    </div>
+    <p class="campuses__note">
+      Free bus transportation is available upon request for scholars who live more than one
+      mile from their school building.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, var(--color-navy-900), var(--color-navy-700));
+    color: var(--color-white);
+    padding-block: var(--space-6);
+  }
+  .hero__inner {
+    max-width: 70ch;
+  }
+  .hero h1 {
+    color: var(--color-white);
+  }
+  .hero__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--color-amber-100);
+    margin-bottom: var(--space-2);
+  }
+  .hero__lede {
+    font-size: 1.15rem;
+    color: var(--color-gray-100);
+  }
+  .hero__actions {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+    margin-top: var(--space-4);
+  }
+
+  .section {
+    padding-block: var(--space-6);
+  }
+  .lede {
+    font-size: 1.1rem;
+  }
+
+  .quick-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-4);
+  }
+  .quick-links__item {
+    text-decoration: none;
+    color: var(--color-text);
+    transition: border-color 0.15s ease;
+  }
+  .quick-links__item:hover {
+    border-color: var(--color-navy-600);
+  }
+  .quick-links__item h3 {
+    color: var(--color-navy-900);
+    margin-bottom: var(--space-1);
+  }
+  .quick-links__item p {
+    margin-bottom: 0;
+    color: var(--color-text-muted);
+  }
+
+  .campuses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+  }
+  .campuses__note {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+  }
+</style>

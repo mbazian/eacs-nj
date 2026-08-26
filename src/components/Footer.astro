@@ -1,0 +1,94 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <p class="site-footer__name">Empowerment Academy Charter School</p>
+      <address>
+        240 Ege Ave.<br />
+        Jersey City, NJ 07304
+      </address>
+      <p>
+        <a href="tel:2017218200">(201) 721-8200</a><br />
+        Fax: (201) 333-5429<br />
+        <a href="mailto:info@empacad.org">info@empacad.org</a>
+      </p>
+      <p>Office Hours: M–F 8:00am – 4:30pm</p>
+    </div>
+
+    <div>
+      <h2>Campuses</h2>
+      <ul class="site-footer__list">
+        <li>Elementary (K–4) — 240 Ege Ave.</li>
+        <li>Middle (5–8) — 211 Sherman Ave.</li>
+        <li>High School (9–10) — 193 Old Bergen Rd.</li>
+        <li>High School (11–12) — 70 Claremont Ave.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Connect</h2>
+      <ul class="site-footer__list">
+        <li><a href="https://www.facebook.com/eacsnj">Facebook</a></li>
+        <li><a href="https://www.instagram.com/eacsnj/">Instagram</a></li>
+        <li><a href="https://www.youtube.com/channel/UCNY4_68cZysjQ9_4efG9DlQ">YouTube</a></li>
+        <li><a href="https://www.linkedin.com/company/eacsnj">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container site-footer__bottom">
+    <p>&copy; {year} Empowerment Academy Charter School. All rights reserved.</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--color-navy-900);
+    color: var(--color-gray-200);
+    margin-top: var(--space-6);
+  }
+  .site-footer__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .site-footer h2 {
+    color: var(--color-white);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: var(--space-2);
+  }
+  .site-footer__name {
+    color: var(--color-white);
+    font-weight: 700;
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+  }
+  .site-footer address {
+    font-style: normal;
+  }
+  .site-footer a {
+    color: var(--color-amber-100);
+  }
+  .site-footer a:hover {
+    color: var(--color-white);
+  }
+  .site-footer__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .site-footer__list li {
+    margin-bottom: var(--space-2);
+  }
+  .site-footer__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-block: var(--space-3);
+    font-size: 0.85rem;
+  }
+</style>

@@ -1,0 +1,130 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+---
+
+<BaseLayout title="Admissions" description="Apply to Empowerment Academy Charter School — free, open enrollment for grades K-12 in Jersey City, NJ.">
+  <PageHero
+    title="Admissions"
+    intro="Apply for School Year 2026–2027 (Fall of 2026). We will be offering grade levels K–12."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <a class="button button--primary apply-cta" href="https://www.eacsnj.org/admissions/" rel="noopener">
+        Apply for the 2026–2027 School Year
+      </a>
+      <p class="apply-note">Applications take only about 2 minutes.</p>
+
+      <div class="callout">
+        <p>
+          <strong>Empowerment Academy receives more applications than it has spaces
+          available</strong> and awards seats via a lottery held in the January preceding a
+          school year. Students who are not enrolled via the lottery are placed on a
+          waitlist.
+        </p>
+        <p>
+          If you want your child to be with us next school year, along with applying for the
+          2026–2027 school year, you should also apply for the current 2025–2026 school year.
+          If a seat becomes available at your child's current grade level and your child is
+          next on the waitlist, take the seat — even mid-year — because once a student is
+          enrolled, they can remain with us through graduation from high school.
+        </p>
+      </div>
+
+      <p>
+        Empowerment Academy and all charter schools are <strong>free public schools</strong>
+        that are open to all students on a space-available basis and are required by law to
+        not discriminate in their admission policies or practices on the basis of
+        intellectual or athletic ability, measures of achievement or aptitude, special
+        education status, proficiency in the English language, or any other basis that would
+        be illegal if used by a traditional public school district. EACS is nonsectarian in
+        its programs, admissions policies, employment practices, and operations.
+      </p>
+
+      <h2>Returning Your Application</h2>
+      <p>If you are completing a paper application, you may submit it any of the following ways:</p>
+      <ul>
+        <li>Mail to: 240 Ege Ave, Jersey City, NJ 07304, ATTN: Registrar</li>
+        <li>Fax to 201-333-5429</li>
+        <li>Email to <a href="mailto:enroll@empacad.org">enroll@empacad.org</a></li>
+        <li>Drop off M–F from 9:00am – 3:00pm at either location</li>
+      </ul>
+
+      <h2>Lottery</h2>
+      <p>
+        The initial application window to be included in the lottery runs from
+        <strong>October 1, 2025</strong> through <strong>January 26, 2026</strong>. The
+        lottery will be held at 240 Ege Ave on <strong>January 30, 2026 at 2:00pm</strong>.
+      </p>
+
+      <p>For questions, email <a href="mailto:enroll@empacad.org">enroll@empacad.org</a>.</p>
+    </div>
+
+    <aside class="page-content__aside">
+      <div class="card">
+        <h2>Campus Locations</h2>
+        <ul class="campus-list">
+          <li><strong>Elementary</strong> · Grades K–4<br />240 Ege Ave, Jersey City, NJ</li>
+          <li><strong>Middle</strong> · Grades 5–8<br />211 Sherman Ave, Jersey City, NJ</li>
+          <li><strong>High School</strong> · Grades 9–10<br />193 Old Bergen Rd, Jersey City, NJ</li>
+          <li><strong>High School</strong> · Grades 11–12<br />70 Claremont Ave, Jersey City, NJ</li>
+        </ul>
+        <p class="campus-note">
+          Free bus transportation is available upon request for scholars who live more than
+          one mile from the school building.
+        </p>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .apply-cta {
+    font-size: 1.05rem;
+  }
+  .apply-note {
+    color: var(--color-text-muted);
+    margin-top: var(--space-2);
+  }
+  .callout {
+    background: var(--color-accent-bg);
+    border-left: 4px solid var(--color-accent);
+    border-radius: var(--radius);
+    padding: var(--space-4);
+    margin-block: var(--space-4);
+  }
+  .callout p:last-child {
+    margin-bottom: 0;
+  }
+  .campus-list {
+    list-style: none;
+    margin: 0 0 var(--space-3);
+    padding: 0;
+  }
+  .campus-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .campus-list li:last-child {
+    border-bottom: none;
+  }
+  .campus-note {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+  }
+
+  @media (min-width: 900px) {
+    .page-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+</style>
