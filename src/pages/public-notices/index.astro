@@ -1,6 +1,10 @@
 ---
+import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
+
+const notices = await getCollection("public-notices");
+notices.sort((a, b) => (b.data.date?.valueOf() ?? 0) - (a.data.date?.valueOf() ?? 0));
 ---
 
 <BaseLayout title="Public Notices" description="Legal notices, bids, RFPs, and board meeting information for Empowerment Academy Charter School.">
@@ -13,11 +17,13 @@ import PageHero from "../../components/PageHero.astro";
     <div class="page-content__main">
       <h2>Current Notices</h2>
       <ul class="doc-list">
-        <li>Special Meeting — Board of Trustees, Thursday, July 30, 2026</li>
-        <li>Bid 2027-001 Custodial Services Public Notice</li>
-        <li>RFP 2026-01 Banking Services</li>
-        <li>Special Meeting 2025-12-18 Public Notice</li>
-        <li>Notice of Rescheduling of EACS April Board of Trustees Meeting</li>
+        {notices.map((notice) =>
+          notice.data.url ? (
+            <li><a href={notice.data.url}>{notice.data.title}</a></li>
+          ) : (
+            <li>{notice.data.title}</li>
+          )
+        )}
       </ul>
 
       <h2>More Public Notices</h2>

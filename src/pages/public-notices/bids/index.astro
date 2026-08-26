@@ -1,6 +1,10 @@
 ---
+import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHero from "../../../components/PageHero.astro";
+
+const bids = await getCollection("bids");
+bids.sort((a, b) => (b.data.date?.valueOf() ?? 0) - (a.data.date?.valueOf() ?? 0));
 ---
 
 <BaseLayout title="RFPs & Bids" description="Current bidding opportunities and requests for proposals for Empowerment Academy Charter School.">
@@ -9,9 +13,13 @@ import PageHero from "../../../components/PageHero.astro";
   <div class="container page-content">
     <div class="page-content__main">
       <ul class="doc-list">
-        <li>2027-001 Custodial Services Bid</li>
-        <li>RFP 2026-01 Banking Services</li>
-        <li>Banking RFP Questions</li>
+        {bids.map((bid) =>
+          bid.data.url ? (
+            <li><a href={bid.data.url}>{bid.data.title}</a></li>
+          ) : (
+            <li>{bid.data.title}</li>
+          )
+        )}
       </ul>
       <p>
         For questions about bidding opportunities, email

@@ -1,0 +1,44 @@
+backend:
+  name: github
+  repo: mbazian/eacs-nj
+  branch: main
+
+# Prototype mode: when true and accessed from localhost, Decap talks to a local
+# `npx decap-server` proxy instead of doing real GitHub OAuth. Remove this line
+# (and set up a real OAuth token-exchange proxy) before this is used in production.
+local_backend: true
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "board-minutes"
+    label: "Board Meeting Minutes"
+    folder: "src/content/board-minutes"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-board-minutes"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Meeting Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
+      - { label: "School Year", name: "school_year", widget: "string", hint: "e.g. 2026–2027" }
+      - { label: "Document URL", name: "url", widget: "string", required: false, hint: "Link to the actual minutes PDF, once hosted" }
+
+  - name: "public-notices"
+    label: "Public Notices"
+    folder: "src/content/public-notices"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, required: false }
+      - { label: "Document URL", name: "url", widget: "string", required: false }
+
+  - name: "bids"
+    label: "RFPs & Bids"
+    folder: "src/content/bids"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, required: false }
+      - { label: "Document URL", name: "url", widget: "string", required: false }
