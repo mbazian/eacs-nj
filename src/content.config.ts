@@ -1,7 +1,8 @@
 import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
 
 const boardMinutes = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/board-minutes" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
@@ -11,7 +12,7 @@ const boardMinutes = defineCollection({
 });
 
 const publicNotices = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/public-notices" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date().optional(),
@@ -20,7 +21,7 @@ const publicNotices = defineCollection({
 });
 
 const bids = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/bids" }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date().optional(),
