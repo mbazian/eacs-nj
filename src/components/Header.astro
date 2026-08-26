@@ -37,7 +37,7 @@ import { mainNav } from "../nav";
         {mainNav.map((item) => (
           <li class="site-nav__item">
             {item.children ? (
-              <details class="site-nav__dropdown">
+              <details class="site-nav__dropdown" name="main-nav-dropdown">
                 <summary>
                   {item.label}
                   <span aria-hidden="true" class="site-nav__caret">▾</span>
@@ -210,3 +210,19 @@ import { mainNav } from "../nav";
     }
   }
 </style>
+
+<script>
+  // Close any open dropdown when clicking outside the nav, or on Escape.
+  const nav = document.querySelector(".site-nav");
+  if (nav) {
+    document.addEventListener("click", (event) => {
+      if (!(event.target instanceof Node) || nav.contains(event.target)) return;
+      nav.querySelectorAll("details[open]").forEach((el) => el.removeAttribute("open"));
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        nav.querySelectorAll("details[open]").forEach((el) => el.removeAttribute("open"));
+      }
+    });
+  }
+</script>
