@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="InTouch Pay — School Payments" description="Online payments through InTouch Pay for Empowerment Academy Charter School families.">
+  <PageHero title="InTouch Pay - School Payments" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>Introducing InTouch Pay</h2>
+      <p>
+        We're thrilled to introduce our online payments system in partnership with InTouch
+        Pay, accessible at
+        <a href="https://nj-empowermentacademy.intouchreceipting.com" rel="noopener">
+          nj-empowermentacademy.intouchreceipting.com
+        </a>.
+      </p>
+      <p>
+        This system offers a seamless experience for various payments including purchases,
+        fines/fees, donations, and more. Cash and PayPal payments remain accepted, and this
+        system enhances convenience with in-house card payments and detailed ledger/receipt
+        access. Please refer to the guide below for more detailed information.
+      </p>
+      <ul class="doc-list">
+        <li>School Payments Guide</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

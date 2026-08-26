@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+---
+
+<BaseLayout title="Calendar" description="School year calendar for Empowerment Academy Charter School, Jersey City, NJ.">
+  <PageHero title="Calendar" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>School Year Calendars</h2>
+      <ul class="doc-list">
+        <li>2026-2027 School Year Calendar</li>
+        <li>2025-2026 School Year Calendar</li>
+      </ul>
+      <p>
+        Board of Trustees meetings, school breaks, and school events are also tracked on our
+        events calendar. For the Board of Trustees meeting schedule specifically, see
+        <a href="/public-notices/meetings/">Meeting Agendas &amp; Minutes</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

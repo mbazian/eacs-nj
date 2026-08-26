@@ -1,0 +1,144 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="HIB Policy" description="Harassment, Intimidation & Bullying policy and related plans for Empowerment Academy Charter School.">
+  <PageHero
+    title="HIB Policy"
+    intro="Harassment, Intimidation & Bullying (HIB) policy, plus emergency remote learning and COVID-19 documentation."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>Anti-Bullying Coordinator &amp; Specialists</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Role</th>
+              <th scope="col">Phone</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lamar Tucker</td>
+              <td>Anti-Bullying Coordinator</td>
+              <td><a href="tel:2016304798">201-630-4798</a></td>
+            </tr>
+            <tr>
+              <td>Catalina Thomas</td>
+              <td>Elementary School HIB Specialist</td>
+              <td><a href="tel:2017218200">201-721-8200</a></td>
+            </tr>
+            <tr>
+              <td>Ida Lopez</td>
+              <td>Elementary School HIB Specialist</td>
+              <td><a href="tel:2017218200">201-721-8200</a></td>
+            </tr>
+            <tr>
+              <td>Aizhaneiya McKenzie</td>
+              <td>Middle School HIB Specialist</td>
+              <td><a href="tel:2019754299">201-975-4299</a></td>
+            </tr>
+            <tr>
+              <td>Ylana Lopez</td>
+              <td>Middle School HIB Specialist</td>
+              <td><a href="tel:2019754299">201-975-4299</a></td>
+            </tr>
+            <tr>
+              <td>Ty-Gena Dozier</td>
+              <td>High School HIB Specialist</td>
+              <td><a href="tel:2016304799">201-630-4799</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Policy</h2>
+      <p>
+        Empowerment Academy Charter School has zero tolerance for Harassment, Intimidation and
+        Bullying (HIB). You can find our Anti-Bullying Policy in the link below. We will
+        continue to review and revise our policies and procedures to maintain a safe and
+        nurturing environment for our scholars.
+      </p>
+      <p>
+        Each year the Anti-Bullying Coordinator in partnership with the Anti-Bullying
+        Specialists, Leadership and the School Safety Team complete a School Self-Assessment
+        for Determining Grades under the Anti-Bullying Bill of Rights Act (ABR). The completed
+        Self-Assessment must then be reviewed by the Board of Trustees. This Assessment was
+        developed in response to the requirement within the ABR for school and district
+        grading. Self-Assessment is intended to help schools and districts evaluate efforts in
+        implementing the ABR. Self-Assessment may serve as an opportunity for schools and
+        school districts to reinforce and strengthen HIB prevention and intervention programs,
+        policies and practices.
+      </p>
+      <p>
+        The Self-Assessment is divided into 8 core elements: HIB Programs, Approaches &amp;
+        Other Initiatives, Training on HIB Policy, Other Staff Instruction &amp; Training,
+        Curriculum &amp; Instruction on HIB, HIB Personnel, HIB Incident Reporting Procedures,
+        HIB Investigation Procedures, and HIB Reporting. Ratings for each indicator: 0 - does
+        not meet the requirements, 1 - partially meets the requirements, 2 - meets all
+        requirements, or 3 - exceeds the requirements.
+      </p>
+
+      <h3>Forms and Resources</h3>
+      <ul class="doc-list">
+        <li>HIB 338 Form (Hibster Online Submission)</li>
+        <li>HIB Policy</li>
+        <li>HIB 338 Form (Parents and Caregivers)</li>
+        <li>HIB 338 Form (Personnel)</li>
+        <li>Anti-Bullying Bill of Rights Act</li>
+        <li>NJ State Website</li>
+        <li>2023-24 SY School Self-Assessment HIB</li>
+        <li>School Climate State Coordinator</li>
+      </ul>
+
+      <h2 id="emergency-remote-learning-plan">Emergency Remote Learning Plan</h2>
+      <p>
+        In the event that we should need to resume virtual learning, this plan outlines the
+        process that we would follow.
+      </p>
+      <ul class="doc-list">
+        <li>Emergency Remote Learning Plan</li>
+      </ul>
+
+      <h2 id="covid-19">COVID-19</h2>
+      <p>
+        COVID-19 related protocols and procedures can be found below in compliance with state
+        and federal mandates. These include documents that address approaches to in-person and
+        remote learning.
+      </p>
+      <ul class="doc-list">
+        <li>Safe Return Plan (Current)</li>
+        <li>The Road Forward: Fall 2022</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 72ch;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin-bottom: var(--space-4);
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

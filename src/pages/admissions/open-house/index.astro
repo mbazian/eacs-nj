@@ -1,0 +1,31 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Open House" description="Open House information for families interested in Empowerment Academy Charter School, Jersey City, NJ.">
+  <PageHero title="Open House" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        Open House dates for the upcoming school year will be posted here as they are
+        scheduled. In the meantime, families interested in visiting Empowerment Academy or
+        learning more about enrollment can reach our Admissions team directly.
+      </p>
+      <p>
+        Contact <a href="mailto:enroll@empacad.org">enroll@empacad.org</a> or call
+        <a href="tel:2017218200">(201) 721-8200</a> to ask about scheduling a visit.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+</style>

@@ -1,0 +1,143 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+
+const minutesByYear = [
+  {
+    year: "2026–2027",
+    entries: [
+      "July 30, 2026 Special Meeting Board Minutes",
+      "July 9, 2026 Board Minutes",
+    ],
+  },
+  {
+    year: "2025–2026",
+    entries: [
+      "June 11, 2026 Board Minutes",
+      "May 14, 2026 Board Minutes",
+      "April 20, 2026 Board Minutes",
+      "March 12, 2026 Board Minutes",
+      "February 12, 2026 Board Minutes",
+      "January 8, 2026 Board Minutes",
+      "December 18, 2025 Special Board Minutes",
+      "December 11, 2025 Board Minutes",
+      "November 13, 2025 Board Minutes",
+      "October 23, 2025 Board Minutes",
+      "September 11, 2025 Board Minutes",
+      "August 14, 2025 Board Minutes",
+      "July 10, 2025 Board Minutes",
+      "June 12, 2025 Board Minutes",
+    ],
+  },
+  {
+    year: "2024–2025",
+    entries: [
+      "May 8, 2025 Board Minutes",
+      "April 10, 2025 Board Minutes",
+      "March 3, 2025 Board Minutes",
+      "February 3, 2025 Board Minutes",
+      "January 9, 2025 Board Minutes",
+      "December 12, 2024 Board Minutes",
+      "November 21, 2024 Board Minutes",
+      "October 10, 2024 Board Minutes",
+      "September 12, 2024 Board Minutes",
+      "August 8, 2024 Board Minutes",
+      "July 11, 2024 Board Minutes",
+    ],
+  },
+  {
+    year: "2023–2024",
+    entries: [
+      "June 13, 2024 Board Minutes",
+      "May 9, 2024 Board Minutes",
+      "April 11, 2024 Board Minutes",
+      "March 14, 2024 Board Minutes",
+      "February 8, 2024 Board Minutes",
+      "January 11, 2024 Board Minutes",
+      "December 14, 2023 Board Minutes",
+      "November 9, 2023 Board Minutes",
+      "October 12, 2023 Board Minutes",
+      "September 14, 2023 Board Minutes",
+      "August 10, 2023 Board Minutes",
+      "July 13, 2023 Board Minutes",
+    ],
+  },
+];
+---
+
+<BaseLayout title="Meeting Agendas & Minutes" description="Board of Trustees meeting dates, agendas, and minutes for Empowerment Academy Charter School.">
+  <PageHero
+    title="Meeting Agendas & Minutes"
+    intro="Board of Trustees meeting schedule, agendas, and minutes archive."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>Board Meeting Schedule</h2>
+      <p>
+        Regular Board of Trustees meetings begin at 7:30 pm at 240 Ege Ave, Jersey City, NJ
+        07304, subject to change. For the current school year's schedule of meeting dates, see
+        the current Board Meetings Schedule document below.
+      </p>
+      <ul class="doc-list">
+        <li>L05 2026-2027 Board Meetings Schedule</li>
+      </ul>
+
+      <h2>Meeting Minutes</h2>
+      <p>Minutes are listed below by school year, most recent first.</p>
+      {
+        minutesByYear.map((group) => (
+          <div class="minutes-group">
+            <h3>{group.year} Meeting Minutes</h3>
+            <ul class="doc-list">
+              {group.entries.map((entry) => (
+                <li>{entry}</li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+
+      <h3>Archived Minutes</h3>
+      <p>View prior meeting minutes in our archive.</p>
+    </div>
+
+    <aside class="page-content__aside">
+      <div class="card">
+        <h2>Board of Trustees</h2>
+        <p>Learn more about our board members on the <a href="/district/board/">Board of Trustees</a> page.</p>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .minutes-group {
+    margin-bottom: var(--space-4);
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-3);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+
+  @media (min-width: 900px) {
+    .page-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+</style>

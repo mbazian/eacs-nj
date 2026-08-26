@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Technology Support" description="Technology support resources for Empowerment Academy Charter School families and students.">
+  <PageHero title="Technology Support" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <ul class="link-list">
+        <li><a href="/departments/technology/">Technology Department</a></li>
+        <li>Student Help Center</li>
+        <li>
+          <a href="https://eacsnj.incidentiq.com/guest/24PND7S8/remotesupport#top" rel="noopener">
+            Submit a Support Request
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .link-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .link-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .link-list li:last-child {
+    border-bottom: none;
+  }
+</style>

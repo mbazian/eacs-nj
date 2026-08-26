@@ -1,0 +1,69 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Curriculum" description="Curriculum and instruction at Empowerment Academy Charter School, aligned with the New Jersey Student Learning Standards.">
+  <PageHero title="Curriculum and Instruction" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        At Empowerment Academy Charter School, our curriculum is fully aligned with the New
+        Jersey Student Learning Standards (NJSLS) and describes in detail what students should
+        know and understand by the conclusion of each grade level in each subject area. The
+        NJSLS require that all students meet specific benchmarks in key areas of Mathematics,
+        Science, English Language Arts, Social Studies, Visual &amp; Performing Arts, Health
+        &amp; Physical Education, World Languages, and Career Readiness. At EA, our dedicated
+        team of educators is committed to providing a stimulating and inclusive learning
+        environment, empowering students to explore, discover and excel. From rigorous core
+        subjects to enriching extracurricular activities, we strive to fulfill our mission of
+        leading our scholars to experience a happy, contributory life!
+      </p>
+      <p>
+        Developing strong values, character, confidence and initiative in our scholars is
+        important to our mission. Hence, our curriculum also includes a Core Values and
+        Character Development component which is addressed within our Community Meeting,
+        Morning Meeting, and Closing Circle instructional periods and infused into instruction
+        throughout the day (e.g., through taking advantage of "Teachable Moments").
+      </p>
+      <p>
+        Throughout the academic year, our educators meet weekly in grade level or
+        subject-based Professional Learning Communities (PLCs). Guided by assessment data,
+        teachers may identify a problem with a curriculum's scope and sequence across grade
+        levels or a need for additional modifications to better serve scholars with special
+        needs. This will be communicated to the relevant Department Chairs and Deans and
+        appropriate curriculum revisions will be made.
+      </p>
+
+      <h2>Curriculum Overview Documents</h2>
+      <ul class="doc-list">
+        <li>ES ELA Curriculum Overview</li>
+        <li>ES Social Studies Curriculum Overview</li>
+        <li>ES Science Curriculum Overview</li>
+        <li>ES Mathematics Curriculum Overview</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 70ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

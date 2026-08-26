@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Academic Success" description="Academic performance and learning growth at Empowerment Academy Charter School, Jersey City, NJ.">
+  <PageHero title="Academic Success" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        Empowerment Academy scholars consistently achieve strong learning growth and academic
+        proficiency compared to their local and statewide peers — even though a greater share
+        of our students are economically disadvantaged than the citywide and statewide
+        average.
+      </p>
+      <p>
+        For detailed student demographics, learning growth data, and proficiency rates by
+        year, see the Student Demographics &amp; Academic Performance section of our
+        <a href="/district/compliance/#annual-reports">Reports &amp; Compliance</a> page.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+</style>

@@ -1,0 +1,86 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="NEHS" description="National Elementary Honor Society (NEHS) at Empowerment Academy Charter School.">
+  <PageHero
+    title="National Elementary Honor Society"
+    intro="Living the Four Pillars: Scholarship — Responsibility — Leadership — Service"
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>What is the National Elementary Honor Society (NEHS)?</h2>
+      <p>
+        The National Elementary Honor Society (NEHS) was established in 2008 by the National
+        Association of Secondary School Principals (NASSP) in partnership with the National
+        Association of Elementary School Principals (NAESP). NEHS is open to both public and
+        nonpublic elementary school students. Students are given recognition for their
+        commitment to living by the Four Pillars: scholarship, responsibility, leadership, and
+        service.
+      </p>
+
+      <h2>Who is Eligible for NEHS?</h2>
+      <ul>
+        <li>Students in grades 4, 5, and 6 that have been enrolled at EACS for a minimum of one trimester.</li>
+        <li>Transfer students from another chapter.</li>
+        <li>Students with a cumulative GPA of 85 or higher after trimester 2.</li>
+        <li>Students with no suspensions and no more than one discipline referral at the time of consideration.</li>
+        <li>Students who have demonstrated responsibility, leadership, and community service.</li>
+      </ul>
+
+      <h2>What is the process for consideration and induction?</h2>
+      <ul>
+        <li>After the 2nd trimester, the faculty council will identify scholars that meet the minimum requirement for scholarship; an 85 cumulative GPA or higher.</li>
+        <li>Scholars who meet the requirement for scholarship will be considered Candidates for Membership.</li>
+        <li>Candidates for Membership will be invited to complete a NEHS Candidate Cover Letter and Form detailing their commitment to living by the Four Pillars: scholarship, responsibility, leadership, and service. A personal statement and faculty input will also be considered.</li>
+        <li>The faculty council will review all Candidates for Membership and select scholars that have met all requirements.</li>
+        <li>Scholars become active members of the chapter during a special induction ceremony during the latter half of the year.</li>
+      </ul>
+
+      <h2>What Happens After Induction?</h2>
+      <ul>
+        <li>Students attend a NEHS meeting monthly.</li>
+        <li>Students plan and organize schoolwide and community service events and activities.</li>
+        <li>Students have the opportunity to serve as Student Officers.</li>
+        <li>Students are expected to maintain an 85 percent or higher cumulative GPA for the remainder of their elementary career (Grades 4-6 for the purposes of NEHS).</li>
+      </ul>
+      <p>
+        Induction happens during the latter half of the year. As a result, inductees are
+        introduced to the full NEHS experience the following year. For example, 4th grade
+        inductees will have 2 full years of active service and 5th grade inductees will have 1
+        full year of active service. 6th grade inductees will only be active members for the
+        remainder of the inducted year; thereafter, 6th graders will be considered Graduate
+        Members (alumni). Nonetheless, induction is a great honor and 6th graders are
+        encouraged to accept invitation for membership.
+      </p>
+
+      <h2>Bylaws</h2>
+      <ul class="doc-list">
+        <li>EACS NEHS Bylaws</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 70ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

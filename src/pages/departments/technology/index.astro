@@ -1,0 +1,58 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Technology" description="Technology plans, acceptable use policies, and cyber security information for Empowerment Academy Charter School.">
+  <PageHero title="Technology" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <ul class="doc-list">
+        <li>Empowerment Technology Plan and AUP Policy</li>
+        <li>Cyber Policies and Compliance — Empowerment Academy Charter School</li>
+        <li>EACSNJ Cyber Security Report 2024-2025</li>
+        <li>Acceptable Use Acknowledgement Form</li>
+        <li>Acceptable Use Addendum 1</li>
+        <li>Acceptable Use Policy: Addendum 2 | H.S. Take Home Devices</li>
+        <li>Acceptable Use Policy: Addendum 3 | MS Responsibility Contract</li>
+      </ul>
+    </div>
+
+    <aside class="page-content__aside">
+      <div class="card">
+        <h2>Need Help?</h2>
+        <p>For technology support, see <a href="/families/technology-support/">Technology Support</a>.</p>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 60ch;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+
+  @media (min-width: 900px) {
+    .page-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+</style>

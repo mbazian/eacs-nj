@@ -1,0 +1,380 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+
+const elementaryStaff = [
+  ["Akilah Davis", "Staff Substitute"],
+  ["Alexa Montas", "1D - Lead Teacher"],
+  ["Alexis Haddock", "Instructional Support Counselor"],
+  ["Alwin Checo", "Custodian"],
+  ["Andrea Themen", "3E - Lead Teacher"],
+  ["Angela Phillips", "3E - Lead Teacher"],
+  ["Angelica Juarez", "1A - Lead Teacher"],
+  ["Anisha Williams", "Staff Substitute"],
+  ["Anna Momziakova", "ESL Teacher - Kinder"],
+  ["Anoh David Ngatta", "2nd Grade Reading Teacher's Assistant"],
+  ["Arabella Robinson-Powell", "3C - Lead Teacher"],
+  ["Ashley Medina", "4B - Lead Teacher"],
+  ["Barbara Maino", "School Counselor"],
+  ["Bethany Burmeister", "3rd Grade RTI"],
+  ["Bhavana Roshan", "4th Grade Reading Teacher's Assistant"],
+  ["Bridget Kiely", "KB - Lead Teacher"],
+  ["Caitlyn Serafin", "KC - Lead Teacher"],
+  ["Catalina Thomas", "Social Worker"],
+  ["Catherine De Castro", "4th Grade RTI"],
+  ["Catherine Ramos", "Administrative Assistant"],
+  ["Chelsea Diggs", "Paraprofessional"],
+  ["David Manzalaoui", "PE (3rd Grade 4th Grade) - Lead Teacher"],
+  ["Ebonee Rosario", "2C - Lead Teacher"],
+  ["Elizabeth Bretz", "4A - Lead Teacher"],
+  ["Elizabeth Orellana", "1B - Lead Teacher"],
+  ["Eman Shehata", "ESL Teacher - 3rd Grade"],
+  ["Evelyn Solano", "Spanish - Lead Teacher"],
+  ["Fernando Cordova", "Spanish - Lead Teacher"],
+  ["Gabriella D'Amato", "Art - Lead Teacher"],
+  ["Gina Miseo Ibarra", "2A - Lead Teacher"],
+  ["Hanane Bouazza", "2nd Grade Math Teacher's Assistant"],
+  ["Hannah Gulick", "Paraprofessional"],
+  ["Heather Wojdylo", "ESL Coordinator and Teacher"],
+  ["Ida Lopez", "Social Worker"],
+  ["Iris Seltzer", "Paraprofessional"],
+  ["Isabel Garced", "Custodian"],
+  ["Jamaris Young", "3-4 Math Special Ed. Support"],
+  ["Jamie Lee", "Transportation"],
+  ["Jeanette Ledda", "4E - Lead Teacher"],
+  ["Jocelyn Maturo", "K-2 Special Ed. Support"],
+  ["Joe Rodriguez", "4D - Lead Teacher"],
+  ["Joseph Tamarez", "PE (1st Grade 2nd Grade) - Lead Teacher"],
+  ["Jouliana Rafla", "ESL Teacher - 2nd Grade"],
+  ["Julie Pursel", "1st Grade RTI"],
+  ["Julie Stone", "Teacher's Assistant 1C"],
+  ["Kalan Smith", "3D - Lead Teacher"],
+  ["Katherine Valdez", "KA - Lead Teacher"],
+  ["Kathleen Hopkinson", "Facilities Coordinator"],
+  ["Kathryn Kalaigian", "2D - Lead Teacher"],
+  ["Kelly Dunlop", "2E - Lead Teacher"],
+  ["Kendall James", "Senior Custodian"],
+  ["Kimberly Owens", "Kindergarten RTI"],
+  ["Lahka Manuel", "Staff Substitute"],
+  ["Lamiaa Elhanafy", "Teacher's Assistant 1A"],
+  ["Lauren Gramatica Orallo", "Occupational Therapy"],
+  ["Lazaros Kolasis", "KD"],
+  ["Lisa Oliver", "Custodian"],
+  ["Logan Squires", "3-4 ELA Special Ed. Support"],
+  ["Lorianne Taylor", "ESL Teacher - 4th Grade"],
+  ["Madai Garcia", "1C - Lead Teacher"],
+  ["Madison Nelson", "KE - ICT"],
+  ["Maggie Kowalik", "PE (Kindergarten & 3C, 1A, 1B)"],
+  ["Mallory Gadye", "2nd Grade RTI"],
+  ["Mattiana Di Martino", "Speech"],
+  ["Maura ElMegeed", "3rd Grade Sci/SS - Lead Teacher"],
+  ["Melissa Espiritu", "2D - Lead Teacher"],
+  ["Melissa Judilla", "2B - Lead Teacher"],
+  ["Michael Sansonia", "Music (All Classes K-4)"],
+  ["Michele Ruffee", "3B - Lead Teacher"],
+  ["Morenike Lambert", "4th Grade Sci/SS"],
+  ["Nahla Nesheiwat", "Teacher's Assistant 1B"],
+  ["Nancy Padua", "4E - Lead Teacher"],
+  ["Nermin Hakim", "Teacher's Assistant KB"],
+  ["Nicole Carcano", "1E - Lead Teacher"],
+  ["Noelia Garcia", "Teacher's Assistant 1D"],
+  ["Nurse Johnson", "Head Nurse"],
+  ["Patria Castillo", "Teacher's Assistant KD"],
+  ["Pearl Casalinuovo", "Teacher's Assistant KE"],
+  ["Pradeshma Singh", "Teacher's Assistant 1E"],
+  ["Priya Ramani Krishna", "Teacher's Assistant KC"],
+  ["Raegan Byrnes", "Technology (All Classes K-4) - Lead Teacher"],
+  ["Ramar Davis", "Custodian - PT"],
+  ["Raul Velazquez", "Instructional Support Counselor"],
+  ["Ritu Rajput", "4th Grade Math Teacher's Assistant"],
+  ["Roniesha Bryant", "Custodian"],
+  ["Rose Tucci", "3A - Lead Teacher"],
+  ["Sabrina Scorsese", "4C - Lead Teacher"],
+  ["Sahar Alqaisi", "Teacher's Assistant KA"],
+  ["Sarah Chiarello", "KE"],
+  ["Sarah Ovais", "Floater Teacher's Assistant (KA Mat. Leave)"],
+  ["Sejal Patel", "G&T Teacher"],
+  ["Shavon Edwards", "Custodian - PT"],
+  ["Sreeja Leju", "Staff Substitute"],
+  ["Stephanie Luciano", "1C - Lead Teacher"],
+  ["Stephanie Ramos", "Paraprofessional"],
+  ["Tiffany Phinazee", "3rd Grade Reading Teacher's Assistant"],
+  ["Tony Williams", "PE Teacher's Assistant"],
+  ["Travis Guzman", "IT Support"],
+  ["Tre Grayson", "Security"],
+  ["Ushasree Bairangula", "3rd Grade Math Teacher's Assistant"],
+  ["Yanina Martinez", "Staff Substitute"],
+  ["Yewon Son", "ESL Teacher - 1st Grade"],
+];
+
+const elementaryLeaders = [
+  ["Brittany Airey", "K-4 Math/SC DCI"],
+  ["Cat Hanley", "K-2 DOS"],
+  ["Christine Lynch", "3-4 Academy Dean"],
+  ["Craig Messmer", "Principal"],
+  ["Jasmin Song", "Dean of Academic Operations"],
+  ["Kristin Mele Cruz", "3-4 DOS"],
+  ["Molly Frawley", "K-4 ELA/SS DCI"],
+  ["Nicole Bischoff", "Special Ed. Chairperson K-4"],
+  ["Samantha Musa", "K-2 Academy Dean"],
+];
+
+const highSchoolStaff = [
+  ["Adriana Cruz", "Staff Substitute"],
+  ["Alan Cano", "Visual Arts Teacher"],
+  ["Amari Taylor", "Instructional Support Counselor"],
+  ["Angelo Morales", "ELA - Lead Teacher"],
+  ["Anjanette White", "Staff Substitute"],
+  ["Anthony Bailey", "Staff Substitute"],
+  ["Ashley Medina", "Science Support Teacher"],
+  ["Audra Zeno", "Staff Substitute"],
+  ["Austin Yang", "Science (Biology/Environmental Science) - Lead Teacher"],
+  ["Bobbie Moore", "Security"],
+  ["Brandon Burbank", "ELA - Lead Teacher"],
+  ["Chloe Sullivan", "Guidance Counselor"],
+  ["Christian Leighton", "Math (Algebra I) - Lead Teacher"],
+  ["Coral Perea", "ELA"],
+  ["Dayja Nelson", "HS Performing Arts"],
+  ["Denise Cannon", "World Language - Lead Teacher"],
+  ["Devell Jones", "Instructional Support Counselor"],
+  ["Dorothy Jackson", "Administrative Assistant"],
+  ["Esther Sinclair", "Math (Alg II) - Lead Teacher"],
+  ["Ethan Zayas", "Staff Substitute"],
+  ["Evelyn Reyes", "Custodian"],
+  ["Gelmaris Rijaard", "Staff Substitute"],
+  ["Grismaylin Diaz", "Custodian"],
+  ["Isaac D'Amico", "Staff Substitute"],
+  ["Jerard Johnson", "Math Support Teacher"],
+  ["Jessica Wilhelm", "School Counselor"],
+  ["Joseph Vicci", "Social Studies (World) - Lead Teacher"],
+  ["Julia Black", "Math - Lead Teacher"],
+  ["Justin Bates", "ELA Special Ed"],
+  ["Kristen Anderson", "ELA Intervention Teacher / Special Ed"],
+  ["Lena Bilotti", "Health/PE Teacher"],
+  ["Lizett Garcia", "Social Studies Special Ed"],
+  ["Margarita Jacobo", "Office Manager"],
+  ["Maria Diaz Ortiz", "HS ESL"],
+  ["Mark Ansay", "Nurse"],
+  ["Maryam Tariq Shuaib", "Science (Chemistry) - Lead Teacher"],
+  ["Mayar Moussa", "Math Support Teacher"],
+  ["Melanie Cohen", "PE / Athletic Coordinator"],
+  ["Musiq Lindquist", "Music"],
+  ["Naomi Brito", "Graphic Arts Teacher"],
+  ["Nezha Essabhi", "Math Intervention Teacher"],
+  ["Patricia Payne", "Staff Substitute"],
+  ["Patrick Oehme", "Social Studies (US II) - Lead Teacher"],
+  ["Paul Montufar", "Business Teacher"],
+  ["Ruben Williams", "Custodian"],
+  ["Rubens Emmanuel", "IT Support"],
+  ["Samira Arias", "ELA"],
+  ["Sandra Edwards", "Security"],
+  ["Shanese Porter", "Senior Custodian"],
+  ["Tasha Lane", "Staff Substitute"],
+  ["Terrence ter", "Security"],
+  ["Thomas McMahon", "Social Studies (USI) - Lead Teacher"],
+  ["Ty-Gena Dozier", "Social Worker"],
+  ["Tykel Tate", "Custodian"],
+  ["Yunchuan He", "Math (Alg II) - Lead Teacher"],
+];
+
+const highSchoolLeaders = [
+  ["Diana Gerges", "Math/Science Academy Dean"],
+  ["Jubrial Nesheiwat", "HS Principal"],
+  ["Melissa Hodgson", "ELA/SS Academy Dean"],
+  ["Samaa Elberry", "Dean of Academic Operations"],
+  ["TyNiesha Chambers", "HS Dean of Students"],
+];
+
+const middleSchoolStaff = [
+  ["Aakansha Simra", "ESL"],
+  ["Aaron Burch", "5-6 Instructional Support Counselor"],
+  ["Adam Shuzman", "6 Social Studies"],
+  ["Adrianne Bunbury", "One-on-One Aide"],
+  ["Aizhaneiya McKenzie", "Social Worker"],
+  ["Alimah Ajani", "Transportation"],
+  ["Amira Faheem", "ELA RTI - Grades 5/6"],
+  ["Andrew Schuster", "PE/Health"],
+  ["Anu Valluri", "7A (DC); HR A - Lead Teacher / Sections 7A, 8B; HR 7A - Lead Teacher / 8B"],
+  ["Aqueelah King", "6th Teacher's Assistant"],
+  ["Armani Royster", "Staff Substitute"],
+  ["Artilla Birchett", "Custodian"],
+  ["Benazir Pitchai", "8D, 8E; HR 8E"],
+  ["Caitlin Stigall", "Sections 5A, 6A; HR 6A - Lead Teacher"],
+  ["Calvin Maxwell", "5/6 Special Ed ELA - Lead Teacher"],
+  ["Cheyennne Smart", "6th Grade Math Support Teacher"],
+  ["China Summers", "8th Social Studies Teacher"],
+  ["Claude Davila", "7D, 7E; HR E"],
+  ["Dana Berk", "Sections 5A, 6A; HR 5A - Lead Teacher"],
+  ["Daquilla Walker", "Security"],
+  ["Desiree Maske", "Custodian"],
+  ["Dominique Singer", "Sections 5D, 5E; HR 5D - Lead Teacher"],
+  ["Dorryn Simmons", "MS PE/AD - Lead Teacher"],
+  ["Elisabeth Meister", "5th Teacher's Assistant"],
+  ["Emily Adams", "Math RTI - Grades 5/6"],
+  ["Emily D'Angelo", "Math RTI - Grades 7/8"],
+  ["Eric Nanevie", "6D, 6E; HR D"],
+  ["Etai Yonah", "PE/Health"],
+  ["Francis Donovan", "7D, 7E; HR D"],
+  ["Francis Doogan", "7 Social Studies"],
+  ["Gabriel Jimenez", "Custodian"],
+  ["Geetika Sharma", "Section 6B, 6C; HR 6C - Lead Teacher"],
+  ["George Gawargi", "Sections 6D, 6E; HR E - Lead Teacher"],
+  ["Ivan Garcia", "8D, 8E; HR D"],
+  ["Jalen Smith", "Custodian"],
+  ["James Hopkins", "Art - Lead Teacher"],
+  ["Jeffrey Horne", "Staff Substitute"],
+  ["Julissa Almonte", "Special Ed. Pull-Out Support"],
+  ["Junita Pullins", "ELA RTI - Grades 7/8"],
+  ["Justin Hernandez", "Sections 5B, 5C; HR C - Lead Teacher"],
+  ["Kennisha Kelly", "Sections 5B, 5C; HR 5B - Lead Teacher"],
+  ["Leiana Dawson", "5th Grade Math Support Teacher"],
+  ["Lisa Deakins", "7/8 Special Ed. ELA"],
+  ["Makayla Hicks", "Sections 7A, 8B; HR 8B - Lead Teacher"],
+  ["Malasia Rojas-Daniels", "8th Teacher's Assistant"],
+  ["Matt Barteluce", "Art - Lead Teacher"],
+  ["Micaela Rispoli", "5D and 5E; HR E"],
+  ["Michael Wertz", "Special Ed. SS Support for MS"],
+  ["Monica Aquino", "One-on-One Aide"],
+  ["Myronda Clinton", "5-8 School Counselor"],
+  ["Najee Rob", "Staff Substitute"],
+  ["Nayalis Perez", "Staff Substitute"],
+  ["Ndeye Fatou Ndiaye", "Sections 5A, 6A; HR 5A - Lead Teacher"],
+  ["Niharika Verma", "6th Science Teacher, HAS MS Certification"],
+  ["Patricia Araujo", "Senior Custodian"],
+  ["Paula Bell", "5 Social Studies - Lead Teacher"],
+  ["Priyanka Bhadoria", "8th Grade Math Support Teacher"],
+  ["Rajni Sharma", "7th Teacher's Assistant"],
+  ["Raphael Armenti", "7B, 7C; HR B - Lead Teacher"],
+  ["Rashawn Hall", "Custodian"],
+  ["Raul Araujo", "Facilities Coordinator"],
+  ["Robert Santana", "8A, 8C; HR C"],
+  ["Roxanne Dawson", "Security"],
+  ["Ruth Garvin", "Staff Substitute"],
+  ["Ruth Morales", "Custodian"],
+  ["Sabrina Peguero", "One-on-One Aide"],
+  ["Saleha Rafaqat", "5th Science Teacher, K-6 Cert Only"],
+  ["Sebastian Olukun", "Office Manager"],
+  ["Seon Hee Lim", "7/8 Language"],
+  ["Sheila McNeil", "7th Grade Math Support Teacher"],
+  ["Shikha Sharma", "7B, 7C; HR C"],
+  ["Taiwo Ijaola", "Reading Specialist"],
+  ["Tanyea Toney", "8A, 8C; HR 8A"],
+  ["Timothy Campbell", "Staff Substitute"],
+  ["Ylana Lopez", "Social Worker"],
+  ["Yolander Houser", "7-8 Instructional Support Counselor"],
+  ["Zai'Arah Parker", "Custodian"],
+  ["Zakiyyah Plantyn", "5-8 Guidance Counselor"],
+];
+
+const middleSchoolLeaders = [
+  ["Allison Palludi", "ELA/SS Academy Dean"],
+  ["Grecia Diaz", "Dean of Academic Operations"],
+  ["Jessica Chartier", "Special Ed. Chairperson 5-8"],
+  ["Lisa Powell", "MS Principal"],
+  ["Shondell Davis", "7-8 Dean of Students"],
+  ["Steve Pankiewicz", "Math/Science Academy Dean"],
+  ["Trinti Brodi", "5-6 Dean of Students"],
+];
+
+const businessOffice = [
+  ["Afeez Abiodun", "Administrative Assistant - Business"],
+  ["Chavelle Porter", "Administrative Assistant - Business"],
+  ["Hui Xue", "Assistant School Business Admin."],
+  ["Menachem Bazian", "Business Administrator"],
+  ["Michael Vacharapanjamas", "Administrative Assistant - Business"],
+];
+
+const crossCampus = [
+  ["Chelsey Smithwick", "5-11 SPEECH"],
+  ["Lauren Gramatica", "K-11 OT"],
+  ["Melanie McBride", "Registrar"],
+  ["Raquel Palmer", "LPN Support Nurse"],
+];
+
+const crossCampusLeaders = [
+  ["Daly Murray-Parsons", "DCI Social Studies"],
+  ["Intisar Hatcher-Wright", "DCI Science"],
+  ["James Laster", "DCI Math"],
+  ["Lamar Tucker", "Student Support Chair"],
+  ["Lauren Cohen", "Special Education Coordinator"],
+  ["Lauren Golden", "Dean of Data & Assessment"],
+  ["Michael Galarza", "Director of IT"],
+  ["Michelle Texeira", "Dean of Culture"],
+  ["Sandra Francis", "Head Office Manager"],
+  ["Shyamdat Seepaul", "Maintenance Coordinator"],
+  ["Yasmin Headley", "DCI ELA"],
+];
+
+const director = [
+  ["Angela Thomas", "Director of Education"],
+  ["Bobby Seetaram", "Director of Operations"],
+];
+
+type Row = [string, string];
+const groups: { heading: string; rows: Row[] }[] = [
+  { heading: "Elementary School", rows: elementaryStaff },
+  { heading: "Elementary School Leaders", rows: elementaryLeaders },
+  { heading: "High School", rows: highSchoolStaff },
+  { heading: "High School Leaders", rows: highSchoolLeaders },
+  { heading: "Middle School", rows: middleSchoolStaff },
+  { heading: "Middle School Leaders", rows: middleSchoolLeaders },
+  { heading: "Business Office", rows: businessOffice },
+  { heading: "Cross Campus", rows: crossCampus },
+  { heading: "Cross Campus Leaders", rows: crossCampusLeaders },
+  { heading: "Director", rows: director },
+];
+---
+
+<BaseLayout title="Meet the Team" description="Staff directory for Empowerment Academy Charter School, Jersey City, NJ, grouped by division.">
+  <PageHero
+    title="Meet the Team"
+    intro="Fulfilling the Mission and Vision of Empowerment Academy takes the dedication and GRIT of over 200 staff members willing to EMPOWER the lives of the scholars of Jersey City."
+  />
+
+  <div class="container page-content">
+    {
+      groups.map((group) => (
+        <section class="team-group">
+          {group.heading.endsWith("Leaders") || group.heading === "Director" ? (
+            <h3>{group.heading}</h3>
+          ) : (
+            <h2>{group.heading}</h2>
+          )}
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Name</th>
+                  <th scope="col">Role</th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.rows.map(([name, role]) => (
+                  <tr>
+                    <td>{name}</td>
+                    <td>{role}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .team-group {
+    margin-bottom: var(--space-5);
+  }
+  .table-wrap {
+    overflow-x: auto;
+  }
+  table {
+    font-size: 0.95rem;
+  }
+</style>

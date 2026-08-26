@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+---
+
+<BaseLayout title="Public Notices" description="Legal notices, bids, RFPs, and board meeting information for Empowerment Academy Charter School.">
+  <PageHero
+    title="Public Notices"
+    intro="In accordance with NJ Public Purchasing Laws, this page lists our legal notices pertaining to public bid documents, RFPs, and legal public notices."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>Current Notices</h2>
+      <ul class="doc-list">
+        <li>Special Meeting — Board of Trustees, Thursday, July 30, 2026</li>
+        <li>Bid 2027-001 Custodial Services Public Notice</li>
+        <li>RFP 2026-01 Banking Services</li>
+        <li>Special Meeting 2025-12-18 Public Notice</li>
+        <li>Notice of Rescheduling of EACS April Board of Trustees Meeting</li>
+      </ul>
+
+      <h2>More Public Notices</h2>
+      <div class="notice-links">
+        <a class="card notice-links__item" href="/public-notices/meetings/">
+          <h3>Meeting Agendas &amp; Minutes</h3>
+          <p>Board of Trustees meeting dates, agendas, and minutes archive.</p>
+        </a>
+        <a class="card notice-links__item" href="/public-notices/bids/">
+          <h3>RFPs &amp; Bids</h3>
+          <p>Current bidding opportunities and requests for proposals.</p>
+        </a>
+      </div>
+
+      <p>For all questions about notices, please email <a href="mailto:mbazian@empacad.org">mbazian@empacad.org</a>.</p>
+
+      <h2>Parent Satisfaction</h2>
+      <p>
+        These reviews were taken from Google Maps. Parents were in no way asked to create
+        these reviews regarding their feelings towards Empowerment Academy.
+      </p>
+      <blockquote class="review">
+        <p>★★★★★ "Empowerment Academy is the best! Truly caring, responsive faculty and instructors that are easily accessible. High emphasis on academics, personal responsibility and the development of the whole child through the focus of core qualities. The students are referred to as scholars and each class is named after a university – how wonderful! … This parent highly recommends Empowerment."</p>
+        <cite>— L. Bodjoua (Proud parent of a Second Grade Scholar)</cite>
+      </blockquote>
+      <blockquote class="review">
+        <p>★★★★★ "My daughter absolutely loves her school and all of her leaders. The difference in her drive, excitement for school, and sense of empowerment is through the roof compared to how she was in her previous school!"</p>
+        <cite>— Fhallon Combs</cite>
+      </blockquote>
+      <blockquote class="review">
+        <p>★★★★★ "Love that school."</p>
+        <cite>— Shaneese Tyson</cite>
+      </blockquote>
+
+      <h3>Yearly Satisfaction Survey</h3>
+      <p>Sample questions from our annual family satisfaction survey:</p>
+      <ul>
+        <li>I am satisfied with Empowerment Academy, overall.</li>
+        <li>The School has high expectations for my child(ren).</li>
+        <li>Empowerment Academy regularly communicates with me concerning my child(ren)'s academic and non-academic progress.</li>
+        <li>Empowerment Academy is helping my child(ren) develop positive moral and civic values.</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 72ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+  .notice-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-4);
+    margin: var(--space-4) 0 var(--space-5);
+  }
+  .notice-links__item {
+    text-decoration: none;
+    color: inherit;
+  }
+  .notice-links__item h3 {
+    margin-bottom: var(--space-2);
+  }
+  .notice-links__item p {
+    margin-bottom: 0;
+    color: var(--color-text-muted);
+  }
+  .review {
+    border-left: 4px solid var(--color-accent);
+    background: var(--color-bg-subtle);
+    border-radius: var(--radius);
+    padding: var(--space-3) var(--space-4);
+    margin: 0 0 var(--space-3);
+  }
+  .review p {
+    margin-bottom: var(--space-2);
+  }
+  .review cite {
+    font-style: normal;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+  }
+</style>

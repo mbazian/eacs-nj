@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="RFPs & Bids" description="Current bidding opportunities and requests for proposals for Empowerment Academy Charter School.">
+  <PageHero title="RFPs - Bidding Opportunities" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <ul class="doc-list">
+        <li>2027-001 Custodial Services Bid</li>
+        <li>RFP 2026-01 Banking Services</li>
+        <li>Banking RFP Questions</li>
+      </ul>
+      <p>
+        For questions about bidding opportunities, email
+        <a href="mailto:mbazian@empacad.org">mbazian@empacad.org</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

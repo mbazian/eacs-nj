@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+---
+
+<BaseLayout title="Departments" description="Empowerment Academy Charter School departments — Food Services, Technology, and Athletics.">
+  <PageHero title="Departments" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>Find information about our school departments below.</p>
+      <div class="dept-links">
+        <a class="card dept-links__item" href="/departments/food-services/">
+          <h2>Food Services</h2>
+          <p>Menus, meal applications, and nutrition program information.</p>
+        </a>
+        <a class="card dept-links__item" href="/departments/technology/">
+          <h2>Technology</h2>
+          <p>Technology plans, acceptable use policies, and cyber security information.</p>
+        </a>
+        <a class="card dept-links__item" href="/departments/athletics/">
+          <h2>Athletics</h2>
+          <p>Sports programs, rosters, schedules, and athletics forms.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .dept-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+  }
+  .dept-links__item {
+    text-decoration: none;
+    color: inherit;
+  }
+  .dept-links__item h2 {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-2);
+  }
+  .dept-links__item p {
+    margin-bottom: 0;
+    color: var(--color-text-muted);
+  }
+</style>

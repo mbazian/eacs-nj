@@ -1,0 +1,62 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="School Lottery Results" description="School lottery results by grade level for Empowerment Academy Charter School, Jersey City, NJ.">
+  <PageHero
+    title="School Lottery Results"
+    intro="2026–2027 Lottery Results — lottery held January 30, 2026."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        Empowerment Academy holds an admissions lottery each January for the following
+        school year. Results for the 2026–2027 lottery are posted below by grade level.
+        Each document lists the students offered a seat and those placed on the waitlist for
+        that grade.
+      </p>
+
+      <h2>Results by Grade Level</h2>
+      <ul class="doc-list">
+        <li>Kindergarten Lottery Results</li>
+        <li>1st Grade Lottery Results</li>
+        <li>2nd Grade Lottery Results</li>
+        <li>3rd Grade Lottery Results</li>
+        <li>4th Grade Lottery Results</li>
+        <li>5th Grade Lottery Results</li>
+        <li>6th Grade Lottery Results</li>
+        <li>7th Grade Lottery Results</li>
+        <li>8th Grade Lottery Results</li>
+        <li>9th Grade Lottery Results</li>
+        <li>10th Grade Lottery Results</li>
+        <li>12th Grade Lottery Results</li>
+      </ul>
+
+      <p>
+        For questions about lottery results or your child's waitlist status, email
+        <a href="mailto:enroll@empacad.org">enroll@empacad.org</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    max-width: 60ch;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

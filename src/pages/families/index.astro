@@ -1,0 +1,125 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+---
+
+<BaseLayout title="Families" description="Resources, handbooks, and school timings for Empowerment Academy Charter School families.">
+  <PageHero
+    title="We Love Our Families!"
+    intro="Information and downloads to help your scholar succeed at Empowerment Academy."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        Empowerment Academy strives to always keep open lines of communication between faculty
+        and families. Empowerment has a vibrant Parent Teacher Organization that is always
+        looking for more parents to get involved!
+      </p>
+      <p>
+        At Empowerment building a tight community is accomplished by hosting evening school
+        events, multiple avenues for parent teacher communication, an approachable school
+        leadership team, and commitment from our parents!
+      </p>
+      <p>
+        On this page, you will find information and downloads pertaining to your scholars'
+        success at Empowerment for the school year.
+      </p>
+
+      <h2>School Timings</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Campus</th>
+              <th scope="col">Drop Off</th>
+              <th scope="col">Half-Day Pick Up</th>
+              <th scope="col">Regular Pick Up</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>K-2nd Grade (LES) — 240 Ege Ave</td>
+              <td>8:15am – 8:30am</td>
+              <td>1:30pm – 1:45pm</td>
+              <td>3:50pm – 4:05pm</td>
+            </tr>
+            <tr>
+              <td>5th-8th Grade (UES) — 211 Sherman Ave</td>
+              <td>7:25am – 7:50am</td>
+              <td>12:15pm – 12:30pm</td>
+              <td>3:05pm – 3:25pm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Morning &amp; Aftercare Payments</h2>
+      <p>
+        See <a href="/families/payments/">InTouch Pay — School Payments</a> for information
+        (K-4 only).
+      </p>
+
+      <h2>Handbooks</h2>
+      <ul class="doc-list">
+        <li>Elementary School Family Handbook 2025-2026</li>
+        <li>Middle School 2025-2026 Family Handbook</li>
+        <li>High School Family Handbook 2025-2026</li>
+      </ul>
+
+      <h2>Educational Stability Liaison</h2>
+      <p>
+        Lamar Tucker<br />
+        <a href="tel:2016304798">201-630-4798</a> |
+        <a href="mailto:ltucker@empacad.org">ltucker@empacad.org</a>
+      </p>
+    </div>
+
+    <aside class="page-content__aside">
+      <div class="card">
+        <h2>Resources &amp; Links</h2>
+        <ul class="link-list">
+          <li><a href="https://www.empowermentacademypto.com/" rel="noopener">Parent Teacher Organization</a></li>
+          <li><a href="/departments/food-services/">Student Meal Program</a></li>
+          <li>Oncourse Connect (Student Grades)</li>
+          <li><a href="/departments/technology/">Technology</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin-bottom: var(--space-4);
+  }
+  .doc-list,
+  .link-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li,
+  .link-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child,
+  .link-list li:last-child {
+    border-bottom: none;
+  }
+
+  @media (min-width: 900px) {
+    .page-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+</style>

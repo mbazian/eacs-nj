@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="New Student Forms &amp; Assurances" description="Forms, policies, and enrollment documents for new Empowerment Academy Charter School families.">
+  <PageHero
+    title="New Student Forms & Assurances"
+    intro="Documents and policies new families need before and after enrollment."
+  />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <p>
+        The documents below cover the policies, forms, and information new families need as
+        they enroll at Empowerment Academy. Most are hosted as shared documents; contact the
+        school office if you need help accessing any of them.
+      </p>
+      <ul class="doc-list">
+        <li>Acceptable Use Policy</li>
+        <li>School Calendar</li>
+        <li>Family Handbook</li>
+        <li>Medical Packet</li>
+        <li>Uniform Information</li>
+        <li>Registration Process</li>
+        <li>Universal Health Form</li>
+        <li>School Supply Lists 26/27</li>
+      </ul>
+      <p>
+        For help locating any of these documents, email
+        <a href="mailto:enroll@empacad.org">enroll@empacad.org</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

@@ -1,0 +1,41 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Assessment Information" description="Assessment notification letters for Empowerment Academy Charter School families.">
+  <PageHero title="Assessment Information" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <ul class="doc-list">
+        <li>SY 24-25 Notification of Assessment</li>
+        <li>SY23 Notification of Assessment</li>
+        <li>SY21 Notification of Assessment</li>
+        <li>SY20 Notification of Assessment</li>
+        <li>SY19 NJSLA Parent Letter</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    padding-block: var(--space-6);
+  }
+  .page-content__main {
+    max-width: 65ch;
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+</style>

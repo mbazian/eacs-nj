@@ -1,0 +1,123 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+---
+
+<BaseLayout title="Board of Trustees" description="Meet the Board of Trustees of Empowerment Academy Charter School, Jersey City, NJ.">
+  <PageHero title="Board of Trustees" />
+
+  <div class="container page-content">
+    <div class="page-content__main">
+      <h2>Founding Member</h2>
+      <h3>Bret Schundler — Founding Group Member</h3>
+      <p>
+        A former New Jersey Commissioner of Education, former COO of The King's College in
+        New York City, and former Mayor of Jersey City, Bret wrote the initial draft of New
+        Jersey's charter school legislation and organized the statewide political support that
+        secured its passage. He was the Lead Founder of Golden Door Charter School here in
+        Jersey City (where he also served as a Board of Trustees President), provided
+        assistance that helped with the start-up of several additional local charter schools
+        (for example, providing CDBG grants that enabled Learning Community Charter School to
+        build classrooms at its original location, the former Jersey City Boys Club facility),
+        and more recently has been providing extensive support for the successful founding of
+        BelovED Community Charter School, also here in Jersey City.
+      </p>
+
+      <h2>Board Members</h2>
+
+      <h3>Monica Quiroga Zaslower — Lead Founder and Board of Trustees President</h3>
+      <p>
+        Our Lead Founder has a long history of working for the welfare of Jersey City's
+        children. She is Board Vice-Chairperson of Hudson County Child Abuse Prevention,
+        serves on the Board of Hudson County Dress for Success, has served for over a decade
+        on the Fundraising &amp; Event Committees of Saint Joseph's School for the Blind and
+        Hudson Cradle in Jersey City, and assisted with the start-up of BelovED Community
+        Charter School here in Jersey City as a volunteer.
+      </p>
+
+      <h3>Lonnie Sobel — Board of Trustees Vice-President</h3>
+      <p>
+        Lonnie Sobel is a serial entrepreneur who has founded and operated a number of small
+        businesses. He currently operates two Family Fun Centers: one in NJ and one in NY.
+        Here in Jersey City, he has been the Chairman of the Zoning Board and the Parking
+        Authority and has been an active member of local neighborhood associations. He is a
+        strong supporter of Jersey City's charter schools.
+      </p>
+
+      <h3>Tom Ogorzalek — Board of Trustees Member</h3>
+      <p>
+        Thomas Ogorzalek is a University Lecturer and Chair of the Curriculum Committee in the
+        School of Architecture at NJIT where he is dedicated to innovative teaching strategies
+        and has received the University Excellence in Teaching Award. He is also a founding
+        partner of Continuum Design and is active with many Jersey City community
+        organizations.
+      </p>
+
+      <h3>Thomas Gallagher — Board Treasurer</h3>
+      <p>
+        Thomas also serves as a Board Member of Liberty Health, the parent board of the Jersey
+        City Medical Center, Hudson County's largest hospital. Presently a Vice President in
+        the Real Estate and Specialty Finance Group of Lepercq, de Neulfize &amp; Co., Inc.,
+        the New York financial services firm, he formerly worked with the City of Jersey City
+        as Director of its Department of Housing, Economic Development &amp; Commerce.
+      </p>
+
+      <h3>Dami Kabiawu — Board of Trustees Member</h3>
+      <p>
+        Dami Kabiawu is an Assistant Professor of Finance in the Business and Finance
+        department at The King's College. She teaches a variety of courses including Corporate
+        Finance, Business Statistics, Financial Modeling, Advanced Excel, Decision Analysis and
+        Intermediate Accounting with a strong focus on using technology to support financial
+        analysis and modeling. She received her Ph.D. in Finance from Rensselaer Polytechnic
+        Institute.
+      </p>
+
+      <h2>Resolution of Censure</h2>
+      <p>
+        The document below was issued before the New Jersey School Ethics Commission.
+      </p>
+      <ul class="doc-list">
+        <li>Resolution of Censure — Before the School Ethics Commission</li>
+      </ul>
+    </div>
+
+    <aside class="page-content__aside">
+      <div class="card">
+        <h2>Board Meetings</h2>
+        <p>
+          For meeting dates, agendas, and minutes, see
+          <a href="/public-notices/meetings/">Meeting Agendas &amp; Minutes</a>.
+        </p>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-block: var(--space-6);
+  }
+  .doc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 60ch;
+  }
+  .doc-list li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .doc-list li:last-child {
+    border-bottom: none;
+  }
+
+  @media (min-width: 900px) {
+    .page-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+</style>
